@@ -1,0 +1,303 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: #20262E;
+  font-family: Helvetica, sans-serif;
+}
+
+.body {
+  padding: 8px;
+}
+
+*::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+*::-webkit-scrollbar-thumb {
+  position: absolute;
+  background: #374353FF;
+  border-radius: 5px;
+}
+
+.inputs-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.field-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.label {
+  font-size: 12px;
+  line-height: 14px;
+  color: white;
+}
+
+.input {
+  background-image: none;
+  box-sizing: border-box;
+  width: 100%;
+  padding: 4px;
+  color: black;
+  border-radius: 1px;
+}
+
+.input:focus {
+  outline: none;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.divider {
+  width: 100%;
+  height: 1px;
+  background: gray;
+}
+
+.text {
+  color: white;
+  font-size: 14px;
+}
+
+.results {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 16px 0;
+}
+
+.subtitle {
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.paleText {
+  color: #757070;
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.details {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.step {
+  box-sizing: border-box;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  padding: 8px;
+  border-radius: 4px;
+  background-color: rgba(255, 255, 255, 0.1);
+  color: white;
+  font-size: 14px;
+}
+
+.step h4 {
+  margin: 0;
+  color: white;
+  margin-bottom: 8px;
+  font-weight: bold;
+}
+
+strong {
+  color: #66a5ff;
+}
+
+.drills {
+  width: 100%;
+  max-width: 560px;
+  display: flex;
+  gap: 12px;
+}
+
+.drill-column {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.drill-header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 4px;
+  border-radius: 10px;
+  border: 2px solid transparent;
+  background: #2C2C2C;
+  color: white;
+  font-size: 18px;
+  font-weight: 700;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+.drill-shaft {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  height: 380px;
+  border-radius: 12px;
+  border: 2px solid transparent;
+  overflow: hidden;
+  background: #1E1E1E;
+}
+
+.drill-column.active .drill-header,
+.drill-column.active .drill-shaft {
+  border-color: #6CA0F5;
+}
+
+.drill-column.active .drill-header {
+  background: #26324A;
+}
+
+.sky {
+  height: 90px;
+  flex-shrink: 0;
+}
+
+.ground {
+  position: relative;
+  flex: 1;
+  margin-bottom: 30px;
+  border-top: 4px solid #9A9A9A;
+  background: linear-gradient(
+    to bottom,
+    #555 0%,
+    #4A4A4A 33%,
+    #404040 66%,
+    #363636 100%
+  );
+}
+
+.drill-shaft::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 30px;
+  background: #363636;
+}
+
+.depth-mark {
+  position: absolute;
+  left: 0;
+  right: 0;
+  border-top: 1px dashed rgba(255, 255, 255, 0.35);
+}
+
+.depth-mark span {
+  position: absolute;
+  right: 4px;
+  top: -14px;
+  color: rgba(255, 255, 255, 0.55);
+  font-size: 10px;
+}
+
+.bore {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 4px;
+  transform: translateX(-50%);
+  background: #1E1E1E;
+}
+
+.drill-position {
+  position: absolute;
+  left: 50%;
+  transform: translate(-50%, -100%);
+  z-index: 1;
+}
+
+.drill-svg {
+  display: block;
+}
+
+.drill-position::before {
+  content: '';
+  position: absolute;
+  bottom: 100%;
+  left: 50%;
+  width: 6px;
+  height: 400px;
+  transform: translateX(-50%);
+  background: #4A4A4A;
+}
+
+.drill-caption {
+  text-align: center;
+  color: #B0B0B0;
+  font-size: 12px;
+}
+
+.drill-column.active .drill-caption {
+  color: white;
+}
+
+.horizontal-scroll {
+	white-space: nowrap;
+  overflow-x: auto;
+}
+
+.header {
+  background: #2A2A2A;
+  display: flex;
+  padding: 4px 8px;
+  justify-content: space-between;
+  align-items: center;
+  align-self: stretch;
+}
+
+.github-icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #8A8A8A;
+}
+
+.github-link {
+  display: flex;
+  padding: 8px;
+  justify-content: center;
+  align-items: center;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.07);
+  color: #FAFAFA;
+  text-align: center;
+  font-variant-numeric: lining-nums tabular-nums;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 16px;
+  transition: opacity 0.2s ease;
+  text-decoration: none;
+}
+
+.github-link:hover {
+  opacity: 0.8;
+}
